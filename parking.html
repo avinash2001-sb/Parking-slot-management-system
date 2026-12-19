@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parking Slots</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body style="background: beige;">
+
+<nav class="navbar navbar-dark bg-dark p-3">
+    <div class="container">
+        <h3 class="text-white">🚗 Parking Management</h3>
+
+        <div>
+            <a href="index.html" class="btn btn-light">Dashboard</a>
+            <a href="parking.html" class="btn btn-success">Parking</a>
+            <a href="history.html" class="btn btn-warning">History</a>
+        </div>
+    </div>
+</nav>
+<div class="container">
+<div class="container mt-5">
+
+    <h2>Parking Slots</h2>
+
+    <div class="mb-3">
+        🟢 Available
+        🔴 Occupied
+        <div>
+           <input type="date" id="filterdate" onchange="displayslots()">
+        </div>
+    </div>
+
+<div id="parkingslots" class="parkingslots mb-4"></div>
+    <!-- <div id="freeslottiming" class="mt-4"></div> -->
+<!-- FREE SLOT POPUP -->
+
+<div class="modal fade" id="freeslotpopup" tabindex="-1">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header bg-success text-white">
+
+                <h5 class="modal-title">Available Slot Timings</h5>
+
+                <button type="button" class="btn-close"
+                data-bs-dismiss="modal"></button>
+
+            </div>
+
+            <div class="modal-body" id="freeslottiming">
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button class="btn btn-secondary"
+                data-bs-dismiss="modal">Close</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+</div>
+<div  id="slotinfo" class="slotinfo btn-warning">
+	<div class="slotstyle container w-75 ">
+
+		<button type="button" onclick="closeslot()"class="btn-close btn-primary" aria-label="Close" style="margin-left: auto;"></button>
+		<input id="personname" type="text"  name="" placeholder="Enter name">
+		<input id="personnumber" type="text"  name="" placeholder="Mobile Number">
+		<input id="vechilenumber" type="text"  name="" placeholder="vechile Number">
+		<!-- <input id="slotdate" type="date"  name="" placeholder=" Slot Date"> -->
+		
+        <h4 class="timestyle">IN TIME<input id="slotintime" type="time"  name="" placeholder="slotintime"></h4>
+
+		<h4 class="timestyle2">OUT TIME<input id="slotouttime" type="time"  name="" placeholder="slot out time" ></h4>
+		<button onclick="payment()" class="btn btn-success" aria-label="submit">PAY TO BOOK SLOT</button>
+		
+	</div>
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+<script src="parking.js"></script>
+
+</body>
+</html>
+
+
+

@@ -1,0 +1,71 @@
+    <!DOCTYPE html>
+    <html>
+    <head>
+    	<meta charset="utf-8">
+    	<meta name="viewport" content="width=device-width, initial-scale=1">
+    	<title>Parking slot</title>
+    	<link rel="stylesheet" type="text/css" href="style.css">
+    	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    </head>
+    <body style="background: beige;">
+    	<nav class="navbar navbar-dark bg-dark p-3">
+        <div class="container">
+            <h3 class="text-white">🚗 Parking Management</h3>
+
+            <div>
+                <a href="index.html" class="btn btn-light">Dashboard</a>
+                <a href="parking.html" class="btn btn-success">Parking</a>
+                <a href="history.html" class="btn btn-warning">History</a>
+            </div>
+        </div>
+    </nav>
+
+   <div class="container mt-5">
+
+    <h2>Booking History</h2>
+    <label class="form-label fw-bold">Filter by Date</label>
+
+    <div class="d-flex gap-3 container">
+        <div class="mb-4">
+        
+
+        <input type="date" id="historydate"
+        class="form-control" style="max-width:300px;"
+        onchange="showhistory()">
+
+        <button class="btn btn-success mt-2"
+        onclick="clearfilter()">
+            Show All History
+        </button>
+
+    </div>
+    
+
+    </div>
+    <div class="mb-4 container">
+        <input type="text" id="vechilenumber" placeholder="TN 67 ER XXXX" 
+        class="form-control" style="max-width:300px;"
+       >
+
+        <button class="btn btn-success mt-2"
+         onclick="showvechile()">
+            Search Vechile
+        </button>
+
+        <button class="btn btn-success mt-2"
+        onclick="clearfilter()">
+            Show All Vechile
+        </button>
+    </div>
+    <div id="list"></div>
+    <div id="vechilelist"></div>
+
+</div>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="history.js"></script>
+    </body>
+    </html>
