@@ -237,7 +237,7 @@ let selecteddate = document.getElementById("filterdate");
     let filterbooking = bookinghistory.filter(value=>{
 
         return value.id === slotid &&
-        value.slotdate === selecteddate &&
+        value.slotdate === selecteddate.value &&
         value.status === "Booked";
 
     });
